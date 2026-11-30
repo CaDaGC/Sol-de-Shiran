@@ -35,3 +35,5 @@ privado/
 **/client_secret*.json
 
 /outputs/
+
+outputs/
