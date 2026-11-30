@@ -1,6 +1,6 @@
 # Sol de Shirán
 
-Sistema de reservas del Complejo Turístico Sol de Shirán. Integra un catálogo de cabañas, disponibilidad por fechas, reservas, pagos de adelantos con Mercado Pago, registro presencial de saldos y daños, check-in, check-out, reseñas y gestión de cuentas.
+Sistema de reservas del Complejo Turístico Sol de Shirán. Integra un catálogo de cabañas, disponibilidad por fechas, reservas, pagos de adelantos con Mercado Pago, registro presencial de saldos y daños, check-in, check-out, reseñas, gestión de cuentas y pedidos a restaurantes durante una estadía activa.
 
 ## Organización
 
@@ -20,7 +20,7 @@ El código del backend se organiza por responsabilidad: modelos, repositorios, D
 
 | Rol | Funciones |
 | --- | --- |
-| ADMIN | Administración de cabañas y usuarios, reservas, bloqueos de fechas y métricas administrativas. |
+| ADMIN | Administración de cabañas y usuarios, reservas, bloqueos de fechas, métricas, restaurantes, categorías, productos y asignaciones de personal. |
 | CLIENTE | Catálogo, reservas propias, adelantos, comprobantes, reseñas, perfil y pedidos durante una estadía activa. |
 | RESTAURANTE | Consulta y atención de pedidos del restaurante asignado. |
 | TRABAJADOR | Consulta general de reservas, registro presencial de pago restante, check-in, check-out y daños opcionales, además de su perfil. |

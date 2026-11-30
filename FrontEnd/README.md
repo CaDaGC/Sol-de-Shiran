@@ -6,7 +6,7 @@ Interfaz Angular 22 para el catálogo de cabañas, reservas, pagos y administrac
 
 | Directorio | Contenido |
 | --- | --- |
-| src/app/pages | Catálogo, detalle, registro, login, gestión, reservas del cliente, panel del personal y métricas. |
+| src/app/pages | Catálogo, detalle, registro, login, gestión, reservas del cliente, panel del personal, métricas y gestión y atención de restaurantes. |
 | src/app/shared | Componentes reutilizables, pagos, comprobantes, detalle de reserva, notificaciones y directivas de formularios. |
 | src/app/services | Acceso HTTP, autenticación y estado compartido. |
 | src/app/models | Contratos y modelos de la interfaz. |
@@ -28,6 +28,9 @@ Interfaz Angular 22 para el catálogo de cabañas, reservas, pagos y administrac
 - Vista y descarga de comprobantes PDF del adelanto.
 - Reseñas con fotografía, nombre público, estrellas y comentario.
 - Gestión administrativa de cuentas, cabañas y fechas bloqueadas.
+- Gestión de restaurantes, categorías, productos con fotografías y asignaciones de personal desde el desplegable Gestión de ADMIN.
+- Panel del rol RESTAURANTE para consultar y atender exclusivamente los pedidos de su local asignado.
+- Aceptación o rechazo de pedidos con motivo, seguimiento de preparación y entrega, registro del cobro presencial y consulta y descarga de comandas PDF.
 
 Las operaciones de escritura solicitan confirmación. Los campos obligatorios se indican con asterisco y muestran su validación al salir del campo o intentar guardar. Las notificaciones de gestión aparecen temporalmente en la esquina superior derecha.
 
@@ -65,6 +68,6 @@ Compose construye el frontend y lo publica en el puerto 4200. No ejecutes npm st
 
 ## Navegación y permisos
 
-El menú se adapta al rol. CLIENTE dispone de sus reservas, catálogo y cuenta; TRABAJADOR administra estancias y su cuenta; ADMIN gestiona el sistema y las métricas administrativas. Las guardas del navegador complementan la autorización del backend, que determina el acceso real a cada operación.
+El menú se adapta al rol. CLIENTE dispone de sus reservas, catálogo y cuenta; TRABAJADOR administra estancias y su cuenta; ADMIN gestiona el sistema, las métricas y los restaurantes; RESTAURANTE accede al panel de pedidos de su local y a su perfil. Las guardas del navegador complementan la autorización del backend, que determina el acceso real a cada operación.
 
 El rol DUENO existe en el dominio, pero su pantalla web de reportes por propiedad todavía no está completada. No debe confundirse la existencia del rol con una vista ya implementada.
