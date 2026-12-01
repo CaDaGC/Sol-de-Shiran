@@ -75,7 +75,7 @@ public class HorarioRestauranteService {
                 throw sinConfiguracion();
             }
 
-            return apertura + " a " + cierre + " (hora de Perú)";
+            return apertura + " a " + cierre;
         } catch (DateTimeParseException exception) {
             throw sinConfiguracion();
         }
