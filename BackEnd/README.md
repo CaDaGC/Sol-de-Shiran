@@ -73,6 +73,6 @@ También puede utilizarse Maven instalado con `mvn test`. Las pruebas de persist
 
 El módulo expone `/api/restaurante/**` y `/api/pedidos/**` a través del Gateway. ADMIN gestiona locales, categorías, productos y asignaciones; RESTAURANTE atiende exclusivamente su local. CLIENTE crea pedidos para una estadía activa y consulta sus propios pedidos.
 
-El horario común es de 08:00 a 22:00, hora de Perú. Los pedidos se pagan al recibir mediante efectivo, Yape/Plin o tarjeta POS. La comanda se genera al aceptar y no acredita el cobro. Los PDF se almacenan en la carpeta indicada por `DRIVE_CARPETA_COMANDAS`; las fotos utilizan `DRIVE_CARPETA_RESTAURANTES` y `DRIVE_CARPETA_PRODUCTOS`.
+El horario común es de 08:00 a 22:00. Los pedidos se pagan al recibir mediante efectivo, Yape/Plin o tarjeta POS. La comanda se genera al aceptar y no acredita el cobro. Los PDF se almacenan en la carpeta indicada por `DRIVE_CARPETA_COMANDAS`; las fotos utilizan `DRIVE_CARPETA_RESTAURANTES` y `DRIVE_CARPETA_PRODUCTOS`.
 
 La creación de pedidos y el checkout se coordinan por reserva mediante un candado con nombre de MySQL. Ambos servicios deben conectarse a la misma instancia MySQL, como ocurre en Compose. El checkout se rechaza mientras haya pedidos nuevos, en preparación o en entrega; también se rechaza si no se puede comprobar esa condición.

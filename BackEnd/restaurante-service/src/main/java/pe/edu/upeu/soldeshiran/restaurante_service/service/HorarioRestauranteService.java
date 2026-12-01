@@ -54,7 +54,7 @@ public class HorarioRestauranteService {
                             + apertura
                             + " a "
                             + cierre
-                            + ", hora de Perú."
+                            + "."
             );
         }
     }
